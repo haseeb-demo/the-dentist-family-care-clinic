@@ -1,0 +1,9 @@
+# /The Dentist Family Care Clinic/
+
+Canonical Origin: https://haseeb-demo.github.io/the-dentist-family-care-clinic
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/the-dentist-family-care-clinic/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/the-dentist-family-care-clinic/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/the-dentist-family-care-clinic/robots.txt): Crawler rules and permissions.
